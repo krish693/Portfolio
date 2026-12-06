@@ -1,4 +1,4 @@
-# 👋 Krish Rauniyar | Personal Portfolio
+👋 Krish Rauniyar | Personal Portfolio
 
 <h3 align="center">
   Full Stack Developer | Problem Solver | Tech Enthusiast
@@ -10,10 +10,7 @@
 
 <p align="center">
   <a href="https://portfolio-taupe-six-o3cb19m7tj.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Portfolio-Visit_Website-7950DD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
-  </a>
-  <a href="https://github.com/krish693">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-7950DD?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
 </p>
 
